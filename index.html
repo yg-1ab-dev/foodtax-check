@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FOOD-TAX CHECK｜VERIQ SYSTEMS</title>
+<style>
+:root{--bg:#f4f6f9;--fg:#1c2733;--muted:#5b6b7a;--line:#d8e0e8;--card:#ffffff;--navy:#16324f;--accent:#1f5fa8}
+*{box-sizing:border-box}
+body{font-family:"Hiragino Kaku Gothic ProN","Yu Gothic",-apple-system,sans-serif;margin:0;background:var(--bg);color:var(--fg)}
+.topbar{background:var(--navy);color:#fff}
+.topbar-in{max-width:860px;margin:0 auto;padding:14px 24px}
+.logo{font-size:15px;font-weight:700;letter-spacing:.28em}
+.logo span{font-weight:400;opacity:.75}
+.wrap{max-width:860px;margin:0 auto;padding:44px 24px 80px}
+h1{font-size:27px;margin:0;line-height:1.5}
+.lead{color:var(--muted);font-size:14.5px;line-height:2;margin-top:14px}
+.points{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;margin-top:28px}
+.point{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px}
+.point b{display:block;font-size:15px;margin-bottom:8px;color:var(--navy)}
+.point p{margin:0;font-size:13.5px;color:var(--muted);line-height:1.8}
+.price{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px 26px;margin-top:14px;font-size:14.5px;line-height:2}
+.price b{font-size:20px;color:var(--navy)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:28px;margin-top:36px}
+.card h2{font-size:19px;margin:0}
+.card .note{color:var(--muted);font-size:13px;margin-top:8px;line-height:1.8}
+.q{margin-top:28px}
+.q p{font-weight:700;font-size:15px;margin:0 0 12px}
+.q p span{color:var(--accent);margin-right:8px}
+.opts{display:flex;flex-wrap:wrap;gap:10px}
+.opts label{border:1px solid var(--line);border-radius:999px;padding:9px 18px;font-size:14px;cursor:pointer;background:#fff}
+.opts label:has(input:checked){background:var(--navy);color:#fff;border-color:var(--navy)}
+.opts input{position:absolute;opacity:0}
+input[type=text],input[type=email]{width:100%;border:1px solid var(--line);border-radius:10px;padding:12px 14px;font-size:15px}
+button.main{background:var(--navy);color:#fff;border:1px solid var(--navy);border-radius:10px;padding:15px 44px;font-size:16px;font-weight:700;cursor:pointer;margin-top:34px;letter-spacing:.04em}
+#msg{margin-top:16px;font-size:14px;color:var(--muted);line-height:1.8}
+footer{color:var(--muted);font-size:12px;margin-top:52px;border-top:1px solid var(--line);padding-top:18px;line-height:1.9}
+</style>
+</head>
+<body>
+<div class="topbar"><div class="topbar-in"><div class="logo">VERIQ <span>SYSTEMS</span></div></div></div>
+<div class="wrap">
+<h1>2027年4月、飲食料品の消費税率が<br>8%から1%に変わります。</h1>
+<p class="lead">酒類・外食・ケータリングは10%のままです。食品EC・定期便・ギフト事業者に必要なのは、自社の商品のうち「どれの税率区分を変え、どれは変えず、どれは確認が必要か」を切り分けることです。商品マスターをお預かりし、その切り分け一覧を3営業日で納品します。</p>
+
+<div class="points">
+<div class="point"><b>変更対象</b><p>8%から1%へ変更すべき商品を抽出します。</p></div>
+<div class="point"><b>変更なし</b><p>酒類・外食・送料・非食品など、税率が変わらない商品を分けます。</p></div>
+<div class="point"><b>要確認</b><p>セット商品、酒類混在、定期便の経過措置など、判定に確認が必要な商品を理由付きで一覧化します。</p></div>
+</div>
+
+<div class="price">
+<b>25,000円</b>（総額・前払い）／ 商品マスター1形式分、3,000件まで<br>
+納期：商品マスター受領と入金確認の両方完了後、3営業日以内　／　対応はメールのみ<br>
+顧客の個人情報、売上・仕入価格は不要です。税率の法的判定を保証するものではなく、最終判定は貴社・税理士等にお願いする前提です。
+</div>
+
+<div class="card">
+<h2>30秒アンケート</h2>
+<p class="note">当てはまるものを選ぶだけです。回答を見て、価格に見合うかどうかをこちらで判定し、メールでご連絡します。見合わない場合は、その旨をお伝えします。</p>
+
+<div class="q"><p><span>Q1</span>税率変更対応の状況は？</p><div class="opts">
+<label><input type="radio" name="q1" value="未定">未定</label>
+<label><input type="radio" name="q1" value="検討中">検討中</label>
+<label><input type="radio" name="q1" value="対応中">対応中</label>
+<label><input type="radio" name="q1" value="対応済み">対応済み</label>
+</div></div>
+
+<div class="q"><p><span>Q2</span>例外になりそうな商品は？（複数可）</p><div class="opts">
+<label><input type="checkbox" name="q2" value="セット商品">セット商品</label>
+<label><input type="checkbox" name="q2" value="酒類混在">酒類混在</label>
+<label><input type="checkbox" name="q2" value="送料込み商品">送料込み商品</label>
+<label><input type="checkbox" name="q2" value="定期便・カタログギフト">定期便・カタログギフト</label>
+<label><input type="checkbox" name="q2" value="特になし">特になし</label>
+</div></div>
+
+<div class="q"><p><span>Q3</span>商品数の目安は？</p><div class="opts">
+<label><input type="radio" name="q3" value="100件未満">100件未満</label>
+<label><input type="radio" name="q3" value="100〜1,000件">100〜1,000件</label>
+<label><input type="radio" name="q3" value="1,000〜3,000件">1,000〜3,000件</label>
+<label><input type="radio" name="q3" value="3,000件超">3,000件超</label>
+</div></div>
+
+<div class="q"><p><span>Q4</span>会社名と、連絡先メールアドレス</p>
+<input type="text" id="office" placeholder="会社名">
+<div style="height:10px"></div>
+<input type="email" id="email" placeholder="メールアドレス">
+</div>
+
+<button class="main" id="send">送信する</button>
+<div id="msg"></div>
+</div>
+</div>
+
+<script>
+"use strict";
+document.getElementById("send").addEventListener("click",()=>{
+  const msg=document.getElementById("msg");
+  const pick=name=>{const el=document.querySelector("input[name="+name+"]:checked");return el?el.value:"";};
+  const q1=pick("q1"),q2=pick("q2"),q3=pick("q3");
+  const q4=[...document.querySelectorAll("input[name=q2]:checked")].map(e=>e.value);
+  const office=document.getElementById("office").value.trim();
+  const email=document.getElementById("email").value.trim();
+  if(!q1||!q3||!q4.length||!office||!email){
+    msg.textContent="未入力の項目があります。Q1〜Q4すべてにお答えください。";
+    return;
+  }
+  const body=[
+    "FOOD-TAX CHECK 30秒アンケート回答","",
+    "会社名："+office,
+    "メール："+email,
+    "Q1 税率変更対応の状況："+q1,
+    "Q2 例外になりそうな商品："+q4.join("、"),
+    "Q3 商品数の目安："+q3
+  ].join("\n");
+  location.href="mailto:veriqsystems@gmail.com?subject="+encodeURIComponent("FOOD-TAX CHECK アンケート回答（"+office+"）")+"&body="+encodeURIComponent(body);
+  msg.textContent="メールソフトが開きます。そのまま送信してください。開かない場合は、回答内容を veriqsystems@gmail.com へお送りください。";
+});
+</script>
+</body>
+</html>
